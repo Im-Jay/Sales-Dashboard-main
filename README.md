@@ -115,23 +115,6 @@ The dataset contains e-commerce transaction records, including:
 
 ---
 
-## 📁 Project Structure
-
-```text
-PowerBI-Sales-Dashboard/
-│
-├── Dashboard.pbix
-├── Dataset.xlsx
-├── README.md
-├── Images/
-│   ├── dashboard-overview.png
-│   ├── sales-analysis.png
-│   ├── customer-analysis.png
-│   └── product-analysis.png
-```
-
----
-
 ## 🚀 How to Use
 
 1. Clone or download this repository.
@@ -176,12 +159,4 @@ The dashboard helps answer questions such as:
 * Connect to a live SQL database.
 * Automate data refresh using Power BI Service.
 
----
 
-## 👨‍💻 Author
-
-Developed by **Jay Bhoge**
-
----
-
-## ⭐ If you found this project helpful, consider giving it a star.
